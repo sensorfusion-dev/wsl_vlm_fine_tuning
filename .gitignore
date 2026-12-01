@@ -1,0 +1,15 @@
+# Environment & secrets
+.env
+
+# Large model weights, training outputs, and WSL disk exports
+models/
+output/
+*.vhdx
+*.tar
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,1 @@
+{"messages": [{"role": "user", "content": "<image>Describe what is in this image in one sentence."}, {"role": "assistant", "content": "A sample multimodal training record showing the ShareGPT JSONL format expected by ms-swift."}], "images": ["path/to/your_image.jpg"]}

@@ -1,0 +1,4 @@
+[wsl2]
+networkingMode=mirrored
+memory=24GB
+swap=16GB
