@@ -8,6 +8,7 @@ Portable WSL2 fine-tuning environment for **Qwen3-VL-8B-Instruct** and **InternV
 - **FP16 (`--torch_dtype float16`)**: Turing `sm_75` does not have native hardware `bfloat16` Tensor Cores.
 - **SDPA (`--attn_impl sdpa`)**: FlashAttention-2 requires Ampere (`sm_80+`).
 - **Auto GPU Selection**: `scripts/common_gpu.sh` automatically selects the 22 GB RTX 2080 Ti (useful if your eGPU laptop also has an internal dGPU).
+- **InternVL3 SDPA patch**: `scripts/train_internvl3_8b.sh` auto-runs `scripts/patch_internvl_sdpa.sh`, which patches the local remote-code so the inner Qwen2 language tower uses SDPA (fp16 `eager` attention NaNs at the Qwen2 "magic" layer 27 on Turing; the `InternVLChatModel` wrapper itself rejects SDPA, but the inner model supports it). Re-run the script any time after `download_models.sh`.
 
 ## Quick Start (Inside WSL2 `vlm-finetune`)
 

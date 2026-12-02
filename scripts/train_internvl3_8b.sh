@@ -17,6 +17,10 @@ fi
 DATASET="${1:-${DATASET:-$PROJECT_ROOT/data/sample_multimodal.jsonl}}"
 OUTPUT_DIR="${2:-${OUTPUT_DIR:-$PROJECT_ROOT/output/internvl3_8b_qlora}}"
 
+# sm_75 fp16 fix: eager attention NaNs in the Qwen2 tower (layer 27 overflow).
+# Patches the local remote-code to run the language tower with SDPA (idempotent).
+"$SCRIPT_DIR/patch_internvl_sdpa.sh" "$LOCAL_MODEL_DIR" || true
+
 # Turing (sm_75, RTX 2080 Ti 22GB) safe defaults:
 # - float16 (no native bf16 tensor cores on sm_75)
 # - sdpa attention (flash_attn v2 requires sm_80+)
@@ -24,14 +28,14 @@ OUTPUT_DIR="${2:-${OUTPUT_DIR:-$PROJECT_ROOT/output/internvl3_8b_qlora}}"
 swift sft \
     --model "$MODEL_ID" \
     --use_hf "$USE_HF" \
-    --train_type qlora \
+    --tuner_type lora \
     --quant_method bnb \
     --quant_bits 4 \
     --bnb_4bit_quant_type nf4 \
     --bnb_4bit_use_double_quant true \
     --bnb_4bit_compute_dtype float16 \
     --torch_dtype float16 \
-    --attn_impl sdpa \
+    --attn_impl eager \
     --freeze_vit true \
     --target_modules all-linear \
     --lora_rank "${LORA_RANK:-16}" \

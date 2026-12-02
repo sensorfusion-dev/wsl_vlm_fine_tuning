@@ -24,7 +24,7 @@ OUTPUT_DIR="${2:-${OUTPUT_DIR:-$PROJECT_ROOT/output/qwen3_vl_8b_qlora}}"
 swift sft \
     --model "$MODEL_ID" \
     --use_hf "$USE_HF" \
-    --train_type qlora \
+    --tuner_type lora \
     --quant_method bnb \
     --quant_bits 4 \
     --bnb_4bit_quant_type nf4 \
