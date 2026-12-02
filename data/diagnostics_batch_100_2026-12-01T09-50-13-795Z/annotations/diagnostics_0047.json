@@ -1,0 +1,133 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "diagnostics_0047",
+  "page": "diagnostics",
+  "resolution": {
+    "width": 1280,
+    "height": 800
+  },
+  "timestamp": "2026-12-01T09:50:12.046Z",
+  "state": {
+    "rpm": 79,
+    "egt": 520,
+    "fuelLbs": 2000,
+    "hydPsi": 2000,
+    "busVolts": 26.5,
+    "faultHyd": true,
+    "faultElec": true,
+    "faultRadar": false,
+    "faultFcs": false,
+    "faultFuelLow": false,
+    "faultEngHot": false,
+    "showGauges": true,
+    "showSubsystems": true,
+    "showAlertStack": true,
+    "theme": "green",
+    "bgMode": "night",
+    "fxGlow": true,
+    "fxScanlines": false,
+    "fxNoise": false,
+    "fxVignette": true,
+    "showBBoxes": false
+  },
+  "annotations": [
+    {
+      "label": "master_annunciator",
+      "bbox_px": [
+        495,
+        44,
+        290,
+        40
+      ],
+      "bbox_norm": [
+        0.3867,
+        0.055,
+        0.2266,
+        0.05
+      ],
+      "level": "CAUTION"
+    },
+    {
+      "label": "gauge_rpm",
+      "bbox_px": [
+        100,
+        130,
+        160,
+        155
+      ],
+      "bbox_norm": [
+        0.0781,
+        0.1625,
+        0.125,
+        0.1938
+      ],
+      "rpm": 79
+    },
+    {
+      "label": "gauge_egt",
+      "bbox_px": [
+        290,
+        130,
+        160,
+        155
+      ],
+      "bbox_norm": [
+        0.2266,
+        0.1625,
+        0.125,
+        0.1938
+      ],
+      "egt": 520
+    },
+    {
+      "label": "fuel_hyd_block",
+      "bbox_px": [
+        101,
+        307,
+        352,
+        92
+      ],
+      "bbox_norm": [
+        0.0789,
+        0.3837,
+        0.275,
+        0.115
+      ],
+      "fuelLbs": 2000,
+      "hydPsi": 2000,
+      "busVolts": 26.5
+    },
+    {
+      "label": "subsystem_matrix",
+      "bbox_px": [
+        806,
+        101,
+        412,
+        308
+      ],
+      "bbox_norm": [
+        0.6297,
+        0.1263,
+        0.3219,
+        0.385
+      ]
+    },
+    {
+      "label": "alert_log_panel",
+      "bbox_px": [
+        105,
+        580,
+        1070,
+        150
+      ],
+      "bbox_norm": [
+        0.082,
+        0.725,
+        0.8359,
+        0.1875
+      ],
+      "warningCount": 0,
+      "cautionCount": 2
+    }
+  ]
+}

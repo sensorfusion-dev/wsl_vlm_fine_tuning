@@ -7,6 +7,11 @@ output/
 *.vhdx
 *.tar
 
+# Dataset PNGs + archive zips stay local (kept inside the WSL distro copy);
+# per-batch manifest.jsonl files remain tracked
+data/*/images/
+data/archive/
+
 # Python / OS artifacts
 __pycache__/
 *.py[cod]

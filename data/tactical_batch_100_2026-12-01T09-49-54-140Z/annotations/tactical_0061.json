@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "tactical_0061",
+  "page": "tactical",
+  "resolution": {
+    "width": 1280,
+    "height": 800
+  },
+  "timestamp": "2026-12-01T09:49:52.402Z",
+  "state": {
+    "weaponMode": "TGP",
+    "masterArm": true,
+    "targetLocked": true,
+    "targetAzimuth": 7,
+    "targetElevation": -7,
+    "targetRange": 8.5,
+    "closureRate": 660,
+    "radarRange": 80,
+    "radarSweep": -40,
+    "ammoCount": 250,
+    "missileCount": 3,
+    "chaffFlare": 48,
+    "showReticle": true,
+    "showDLZ": true,
+    "showRadarScope": true,
+    "showStores": true,
+    "iffFriendly": false,
+    "theme": "green",
+    "bgMode": "night",
+    "fxGlow": true,
+    "fxScanlines": false,
+    "fxNoise": false,
+    "fxVignette": true,
+    "showBBoxes": false
+  },
+  "annotations": [
+    {
+      "label": "master_arm_banner",
+      "bbox_px": [
+        56,
+        42,
+        210,
+        56
+      ],
+      "bbox_norm": [
+        0.0437,
+        0.0525,
+        0.1641,
+        0.07
+      ],
+      "masterArm": true,
+      "weaponMode": "TGP"
+    },
+    {
+      "label": "weapon_reticle",
+      "bbox_px": [
+        501,
+        261,
+        278,
+        278
+      ],
+      "bbox_norm": [
+        0.3914,
+        0.3262,
+        0.2172,
+        0.3475
+      ],
+      "weaponMode": "TGP"
+    },
+    {
+      "label": "target_designator",
+      "bbox_px": [
+        673,
+        417,
+        68,
+        82
+      ],
+      "bbox_norm": [
+        0.5258,
+        0.5212,
+        0.0531,
+        0.1025
+      ],
+      "locked": true,
+      "iffFriendly": false,
+      "range": 8.5
+    },
+    {
+      "label": "shoot_cue",
+      "bbox_px": [
+        590,
+        548,
+        100,
+        34
+      ],
+      "bbox_norm": [
+        0.4609,
+        0.685,
+        0.0781,
+        0.0425
+      ]
+    },
+    {
+      "label": "dlz_scale",
+      "bbox_px": [
+        1122,
+        262,
+        128,
+        308
+      ],
+      "bbox_norm": [
+        0.8766,
+        0.3275,
+        0.1,
+        0.385
+      ],
+      "range": 8.5,
+      "closureRate": 660
+    },
+    {
+      "label": "radar_b_scope",
+      "bbox_px": [
+        1020,
+        546,
+        200,
+        203
+      ],
+      "bbox_norm": [
+        0.7969,
+        0.6825,
+        0.1563,
+        0.2537
+      ],
+      "radarRange": 80
+    },
+    {
+      "label": "stores_block",
+      "bbox_px": [
+        58,
+        651,
+        155,
+        78
+      ],
+      "bbox_norm": [
+        0.0453,
+        0.8137,
+        0.1211,
+        0.0975
+      ],
+      "missiles": 3,
+      "ammo": 250,
+      "chaffFlare": 48
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "nav_hsi_0066",
+  "page": "nav_hsi",
+  "resolution": {
+    "width": 1280,
+    "height": 800
+  },
+  "timestamp": "2026-12-01T09:49:12.172Z",
+  "state": {
+    "heading": 143,
+    "course": 90,
+    "cdiDeviation": -0.3,
+    "waypointId": "WPT-01 (KLAX)",
+    "wptBearing": 122,
+    "wptDistance": 57,
+    "groundSpeed": 390,
+    "windDir": 80,
+    "windSpeed": 28,
+    "rangeScale": 160,
+    "showCompassRose": true,
+    "showCDI": true,
+    "showRoute": true,
+    "showWind": true,
+    "showILS": false,
+    "showRangeRings": true,
+    "theme": "green",
+    "bgMode": "night",
+    "fxGlow": true,
+    "fxScanlines": false,
+    "fxNoise": false,
+    "fxVignette": true,
+    "showBBoxes": false
+  },
+  "annotations": [
+    {
+      "label": "hsi_compass_rose",
+      "bbox_px": [
+        380,
+        127,
+        520,
+        558
+      ],
+      "bbox_norm": [
+        0.2969,
+        0.1588,
+        0.4063,
+        0.6975
+      ],
+      "heading": 143
+    },
+    {
+      "label": "cdi_indicator",
+      "bbox_px": [
+        545,
+        330,
+        190,
+        190
+      ],
+      "bbox_norm": [
+        0.4258,
+        0.4125,
+        0.1484,
+        0.2375
+      ],
+      "course": 90,
+      "cdiDeviation": -0.3
+    },
+    {
+      "label": "waypoint_marker",
+      "bbox_px": [
+        594,
+        328,
+        110,
+        28
+      ],
+      "bbox_norm": [
+        0.4641,
+        0.41,
+        0.0859,
+        0.035
+      ],
+      "waypoint": "WPT-01 (KLAX)",
+      "distance": 57
+    },
+    {
+      "label": "nav_data_block",
+      "bbox_px": [
+        56,
+        64,
+        210,
+        164
+      ],
+      "bbox_norm": [
+        0.0437,
+        0.08,
+        0.1641,
+        0.205
+      ],
+      "waypoint": "WPT-01 (KLAX)",
+      "ete": "08:46"
+    },
+    {
+      "label": "wind_vector_block",
+      "bbox_px": [
+        1062,
+        76,
+        195,
+        82
+      ],
+      "bbox_norm": [
+        0.8297,
+        0.095,
+        0.1523,
+        0.1025
+      ],
+      "windDir": 80,
+      "windSpeed": 28
+    }
+  ]
+}

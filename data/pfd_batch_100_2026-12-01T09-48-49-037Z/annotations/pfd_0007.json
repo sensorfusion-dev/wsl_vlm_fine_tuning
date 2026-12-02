@@ -1,0 +1,172 @@
+{
+  "schema_version": "1.0",
+  "sample_id": "pfd_0007",
+  "page": "pfd",
+  "resolution": {
+    "width": 1280,
+    "height": 800
+  },
+  "timestamp": "2026-12-01T09:48:42.938Z",
+  "state": {
+    "pitch": -27,
+    "roll": -19,
+    "airspeed": 250,
+    "altitude": 25000,
+    "heading": 176,
+    "vsi": -4100,
+    "aoa": 21.2,
+    "gLoad": 7.1,
+    "flightMode": "ILS",
+    "showPitchLadder": true,
+    "showAirspeed": true,
+    "showAltitude": true,
+    "showHeading": true,
+    "showFPV": true,
+    "showRollArc": true,
+    "showAoAG": true,
+    "gearDown": false,
+    "stallWarning": true,
+    "pullUpCue": false,
+    "theme": "green",
+    "bgMode": "night",
+    "fxGlow": true,
+    "fxScanlines": false,
+    "fxNoise": false,
+    "fxVignette": true,
+    "showBBoxes": false
+  },
+  "annotations": [
+    {
+      "label": "pitch_ladder",
+      "bbox_px": [
+        410,
+        190,
+        460,
+        420
+      ],
+      "bbox_norm": [
+        0.3203,
+        0.2375,
+        0.3594,
+        0.525
+      ],
+      "pitch": -27,
+      "roll": -19
+    },
+    {
+      "label": "flight_path_vector",
+      "bbox_px": [
+        614,
+        469,
+        64,
+        44
+      ],
+      "bbox_norm": [
+        0.4797,
+        0.5863,
+        0.05,
+        0.055
+      ]
+    },
+    {
+      "label": "roll_arc",
+      "bbox_px": [
+        500,
+        209,
+        280,
+        70
+      ],
+      "bbox_norm": [
+        0.3906,
+        0.2612,
+        0.2188,
+        0.0875
+      ],
+      "roll": -19
+    },
+    {
+      "label": "heading_tape",
+      "bbox_px": [
+        410,
+        44,
+        460,
+        74
+      ],
+      "bbox_norm": [
+        0.3203,
+        0.055,
+        0.3594,
+        0.0925
+      ],
+      "heading": 176
+    },
+    {
+      "label": "airspeed_tape",
+      "bbox_px": [
+        67,
+        220,
+        108,
+        394
+      ],
+      "bbox_norm": [
+        0.0523,
+        0.275,
+        0.0844,
+        0.4925
+      ],
+      "airspeed": 250,
+      "mach": 0.38
+    },
+    {
+      "label": "altitude_tape",
+      "bbox_px": [
+        1111,
+        220,
+        114,
+        394
+      ],
+      "bbox_norm": [
+        0.868,
+        0.275,
+        0.0891,
+        0.4925
+      ],
+      "altitude": 25000,
+      "vsi": -4100
+    },
+    {
+      "label": "flight_telemetry_block",
+      "bbox_px": [
+        66,
+        641,
+        150,
+        102
+      ],
+      "bbox_norm": [
+        0.0516,
+        0.8013,
+        0.1172,
+        0.1275
+      ],
+      "flightMode": "ILS",
+      "aoa": 21.2,
+      "gLoad": 7.1,
+      "gearDown": false
+    },
+    {
+      "label": "stall_warning",
+      "bbox_px": [
+        530,
+        685,
+        220,
+        38
+      ],
+      "bbox_norm": [
+        0.4141,
+        0.8562,
+        0.1719,
+        0.0475
+      ]
+    }
+  ]
+}
